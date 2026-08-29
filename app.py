@@ -20,7 +20,7 @@ st.set_page_config(
 
 @st.cache_data
 def load_data():
-    df = pd.read_csv("DMart 2.csv")
+    df = pd.read_csv("supermarket_data 2.csv")
 
     # Remove extra spaces from column names
     df.columns = df.columns.str.strip()
